@@ -146,6 +146,11 @@ img {
     margin-bottom: 14px;
 }
 
+.hero-looking {
+    font-size: clamp(16px, 1.7vw, 19px);
+    margin-bottom: 14px;
+}
+
 .hero-more {
     font-size: clamp(16px, 1.7vw, 19px);
     margin-bottom: 20px;
